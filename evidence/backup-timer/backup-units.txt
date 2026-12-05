@@ -1,0 +1,47 @@
+# /etc/systemd/system/project-db-backup.service
+[Unit]
+Description=Project PostgreSQL custom-format backup
+Requires=postgresql.service
+After=postgresql.service
+
+[Service]
+Type=oneshot
+User=postgres
+Group=postgres
+WorkingDirectory=/var/lib/postgresql
+ExecStart=/usr/local/sbin/project-db-backup
+TimeoutStartSec=90s
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=strict
+ReadWritePaths=/var/backups/project-db-scheduled
+StandardOutput=journal
+StandardError=journal
+
+# /etc/systemd/system/project-db-backup.timer
+[Unit]
+Description=Daily project DB backup at 03:00 Asia/Seoul
+
+[Timer]
+OnCalendar=*-*-* 18:00:00 UTC
+Persistent=true
+AccuracySec=1min
+RandomizedDelaySec=0
+Unit=project-db-backup.service
+
+[Install]
+WantedBy=timers.target
+
+# /etc/systemd/system/project-db-backup-check.timer
+[Unit]
+Description=Two bounded automatic backup verification runs
+
+[Timer]
+OnActiveSec=15s
+OnActiveSec=135s
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=project-db-backup.service
+RemainAfterElapse=yes

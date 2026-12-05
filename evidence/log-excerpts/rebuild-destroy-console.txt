@@ -1,0 +1,36 @@
+cloudstack_firewall.ssh: Destroying... [id=[RESOURCE-ID]]
+cloudstack_egress_firewall.project: Destroying... [id=[RESOURCE-ID]]
+cloudstack_egress_firewall.project: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_firewall.ssh: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_egress_firewall.project: Destruction complete after 19s
+cloudstack_firewall.ssh: Still destroying... [id=[RESOURCE-ID], 00m20s elapsed]
+cloudstack_firewall.ssh: Destruction complete after 22s
+cloudstack_port_forward.app01_ssh: Destroying... [id=[RESOURCE-ID]]
+cloudstack_port_forward.app01_ssh: Destruction complete after 6s
+cloudstack_instance.lb02: Destroying... [id=[RESOURCE-ID]]
+cloudstack_instance.app01: Destroying... [id=[RESOURCE-ID]]
+cloudstack_instance.app02: Destroying... [id=[RESOURCE-ID]]
+cloudstack_instance.data01: Destroying... [id=[RESOURCE-ID]]
+cloudstack_instance.lb01: Destroying... [id=[RESOURCE-ID]]
+cloudstack_instance.lb02: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_instance.data01: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_instance.app01: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_instance.app02: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_instance.lb01: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_instance.app02: Destruction complete after 10s
+cloudstack_instance.app01: Destruction complete after 10s
+cloudstack_instance.lb01: Destruction complete after 10s
+cloudstack_instance.lb02: Destruction complete after 10s
+cloudstack_instance.data01: Still destroying... [id=[RESOURCE-ID], 00m20s elapsed]
+cloudstack_instance.data01: Destruction complete after 22s
+cloudstack_network.project: Destroying... [id=[RESOURCE-ID]]
+terraform : 
+위치 줄:1 문자:1
++ terraform apply -no-color tfplan-rebuild-destroy 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error: Error deleting network project-net-32223745: Undefined error: {"errorcode":530,"errortext":"Failed to delete net
+work"}
+

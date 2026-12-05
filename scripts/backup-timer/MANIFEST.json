@@ -1,0 +1,42 @@
+[
+  {
+    "name": "LOCAL-CHECKS.txt",
+    "bytes": 665,
+    "sha256": "d246ac3bb3051e4fa50f4da97c50d09fabde12018d585290c74cf61818cd7249"
+  },
+  {
+    "name": "README.md",
+    "bytes": 3919,
+    "sha256": "aea1b445398ddcdcac12970739870cf98d1062b7ce5d73db6eefc7d74456690f"
+  },
+  {
+    "name": "backup-db-scheduled.sh",
+    "bytes": 1955,
+    "sha256": "1edb3114ca4b7d901323d727b5c29f36a6c991a8219fd48e9adbdf3a8b087fd8"
+  },
+  {
+    "name": "install.sh",
+    "bytes": 1980,
+    "sha256": "76cc58db27bb48a68cc0a695fc7c79e6f908e4b3d9061d9c661cdf13064ec3c4"
+  },
+  {
+    "name": "project-db-backup-check.timer",
+    "bytes": 197,
+    "sha256": "e03352d1eebe353726c9e85c514e8c77d1dda6007f1feb496bfa239636a3fd05"
+  },
+  {
+    "name": "project-db-backup.service",
+    "bytes": 446,
+    "sha256": "c70ef084ecea77262129f88fd1316e1d03a2525058f5253948b9553ecf3e37a2"
+  },
+  {
+    "name": "project-db-backup.timer",
+    "bytes": 221,
+    "sha256": "3d66ff52070fdcc91f9bb17972f78739994cac52b211a4455c206158eb79f3a3"
+  },
+  {
+    "name": "test_backup.py",
+    "bytes": 3959,
+    "sha256": "7e96566d7993d9391f29c1681cba64f055c2a61c89b47dbae88b123493d5b708"
+  }
+]

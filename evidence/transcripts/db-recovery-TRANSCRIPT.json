@@ -1,0 +1,12 @@
+{
+  "provenance": "작업 대화의 JSON 출력 전사. PC 원본 db-recovery-timeline.json은 별도 병합 대상.",
+  "database": "project_dr_20261203T111009Z",
+  "backup": "project_db_20261203T110709Z.dump",
+  "post_backup_rows_before": 2,
+  "fault_at_utc": "2026-12-03T11:11:14.169404+00:00",
+  "verified_at_utc": "2026-12-03T11:11:14.909222+00:00",
+  "training_recovery_seconds": 0.74,
+  "restored_applicants": 1003,
+  "post_backup_rows_lost": 2,
+  "verification": "passed"
+}

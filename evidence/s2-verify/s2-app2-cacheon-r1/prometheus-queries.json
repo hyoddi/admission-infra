@@ -1,0 +1,6 @@
+{
+    "cpu_percent":  "100 * (1 - avg by (node) (rate(node_cpu_seconds_total{job=\"project_nodes\",mode=\"idle\"}[1m])))",
+    "memory_used_percent":  "100 * (1 - node_memory_MemAvailable_bytes{job=\"project_nodes\"} / node_memory_MemTotal_bytes{job=\"project_nodes\"})",
+    "memory_available_bytes":  "node_memory_MemAvailable_bytes{job=\"project_nodes\"}",
+    "up":  "up{job=\"project_nodes\"}"
+}

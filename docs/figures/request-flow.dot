@@ -1,0 +1,4 @@
+digraph G {graph [rankdir=TB,bgcolor="white",pad="0.15",nodesep="0.35",ranksep="0.25"]; node [shape=box,style="solid",fillcolor="white",color="black",fontname="Noto Serif CJK KR",fontsize=12,margin="0.14,0.09"]; edge [color="black",fontname="Noto Serif CJK KR",fontsize=10];req[label="조회 POST
+입력·발표 시각 검사"]; auth[label="DB 해시 조회·비밀번호 검증"];cache[label="인증 후 Redis 결과 조회"];db[label="DB 결과 조회
+MISS / OFF / BYPASS"];reply[label="조회 결과 + APP 식별
+Cache-Control: no-store"]; req->auth->cache;cache->reply[label="HIT"];cache->db[label="미적중·미사용·오류"];db->reply;}

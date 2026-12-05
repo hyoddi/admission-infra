@@ -1,0 +1,6 @@
+{"utc": "2026-12-03T16:23:26.271512+00:00", "at_s": 20.046397, "event": "recovery_timer_armed", "delay_seconds": 70}
+{"utc": "2026-12-03T16:23:26.271618+00:00", "at_s": 20.046491, "event": "stop_requested"}
+{"utc": "2026-12-03T16:23:26.419908+00:00", "at_s": 20.194793, "event": "stop_confirmed"}
+{"utc": "2026-12-03T16:24:06.225485+00:00", "at_s": 60.000404, "event": "start_requested"}
+{"utc": "2026-12-03T16:24:06.299269+00:00", "at_s": 60.074154, "event": "start_confirmed"}
+{"utc": "2026-12-03T16:24:06.323833+00:00", "at_s": 60.098718, "event": "recovery_timer_cancelled"}

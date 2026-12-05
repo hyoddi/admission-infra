@@ -1,0 +1,7 @@
+Local verification only; not live DATA backup evidence.
+- bash -n: both shell scripts passed.
+- Four isolated tests passed: success/checksum/mode0600; dump failure; archive-list failure; wrong-host refusal.
+- Fixture tests replace host/user guards, destination and pg_dump/pg_restore commands in a temporary copy. No real DB backup was performed locally.
+- systemd-analyze verify passed with a local placeholder PostgreSQL dependency and a substituted executable path. No unit was installed or started.
+- Calendar expression *-*-* 18:00:00 UTC parsed successfully.
+- The DATA installer repeats host/DB checks and actual-path unit validation before enabling timers.

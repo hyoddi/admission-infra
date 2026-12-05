@@ -1,0 +1,18 @@
+{
+  "scope": "LB1 nginx process failure",
+  "label": "s1-r1",
+  "started_at_utc": "2026-12-03T16:23:06.225567+00:00",
+  "node": "lb01",
+  "script_sha256": "e3c419d4557c94ac7fc1ad875211534e0e116885477cdd4a6bd4ca494ae2e92c",
+  "duration_seconds": 120,
+  "stop_at_seconds": 20,
+  "start_at_seconds": 60,
+  "probe_interval_seconds": 1,
+  "probe_timeout_seconds": 2,
+  "goals_set_before_run": {
+    "first_valid_lookup_seconds": 10,
+    "local_vip_return_seconds": 20
+  },
+  "observer_path": "LB1 -> service VIP -> active LB -> APP -> DATA",
+  "notes": "Public demo account; no credentials or target addresses are written into evidence."
+}

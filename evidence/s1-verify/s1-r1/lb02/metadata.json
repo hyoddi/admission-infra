@@ -1,0 +1,9 @@
+{
+  "mode": "read_only_watch",
+  "node": "lb02",
+  "label": "s1-r1",
+  "started_at_utc": "2026-12-03T16:22:53.978741+00:00",
+  "duration_seconds": 180,
+  "ntp_synchronized": "yes",
+  "service_changes": false
+}

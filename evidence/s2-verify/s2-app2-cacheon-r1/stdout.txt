@@ -1,0 +1,64 @@
+
+
+  █ THRESHOLDS 
+
+    dropped_iterations
+    ✓ 'count==0' count=0
+
+    http_req_duration
+    ✓ 'p(95)<=2000' p(95)=275.88ms
+
+      {phase:peak}
+      ✓ 'p(95)<=2000' p(95)=256.88ms
+
+    http_req_failed
+    ✓ 'rate<=0.01' rate=0.00%
+
+      {phase:peak}
+      ✓ 'rate<=0.01' rate=0.00%
+
+    lookup_errors
+    ✓ 'rate<=0.01' rate=0.00%
+
+      {phase:peak}
+      ✓ 'rate<=0.01' rate=0.00%
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 1990    11.011048/s
+    checks_succeeded...: 100.00% 1990 out of 1990
+    checks_failed......: 0.00%   0 out of 1990
+
+    ✓ HTTP 200
+    ✓ correct applicant and result
+
+    CUSTOM
+    cache_bypasses.................: 0      0/s
+    cache_hits.....................: 284    1.571426/s
+    cache_misses...................: 711    3.934098/s
+    cache_off......................: 0      0/s
+    lookup_errors..................: 0.00%  0 out of 995
+      { phase:peak }...............: 0.00%  0 out of 600
+
+    HTTP
+    http_req_duration..............: avg=205.19ms min=115.37ms med=205.14ms max=615.22ms p(90)=244.88ms p(95)=275.88ms
+      { expected_response:true }...: avg=205.19ms min=115.37ms med=205.14ms max=615.22ms p(90)=244.88ms p(95)=275.88ms
+      { phase:peak }...............: avg=199.23ms min=115.37ms med=196.75ms max=615.22ms p(90)=236.3ms  p(95)=256.88ms
+    http_req_failed................: 0.00%  0 out of 995
+      { phase:peak }...............: 0.00%  0 out of 600
+    http_reqs......................: 995    5.505524/s
+
+    EXECUTION
+    dropped_iterations.............: 0      0/s
+    iteration_duration.............: avg=205.44ms min=115.37ms med=205.28ms max=615.75ms p(90)=245.05ms p(95)=277.05ms
+    iterations.....................: 995    5.505524/s
+    vus............................: 0      min=0        max=3 
+    vus_max........................: 50     min=50       max=50
+
+    NETWORK
+    data_received..................: 454 kB 2.5 kB/s
+    data_sent......................: 196 kB 1.1 kB/s
+
+
+

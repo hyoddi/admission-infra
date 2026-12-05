@@ -1,0 +1,16 @@
+data.cloudstack_zone.dku: Reading...
+data.cloudstack_zone.dku: Read complete after 0s [id=[RESOURCE-ID]]
+cloudstack_network.project: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_instance.app01: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_instance.lb02: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_instance.lb01: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_egress_firewall.project: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_instance.app02: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_instance.data01: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_port_forward.app01_ssh: Refreshing state... [id=[RESOURCE-ID]]
+cloudstack_firewall.ssh: Refreshing state... [id=[RESOURCE-ID]]
+
+No changes. Your infrastructure matches the configuration.
+
+Terraform has compared your real infrastructure against your configuration
+and found no differences, so no changes are needed.

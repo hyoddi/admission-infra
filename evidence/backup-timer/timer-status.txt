@@ -1,0 +1,5 @@
+NEXT                        LEFT LAST                           PASSED UNIT                          ACTIVATES
+Fri 2026-12-04 18:00:00 UTC  15h -                                   - project-db-backup.timer       project-db-backup.service
+-                              - Fri 2026-12-04 01:10:03 UTC 50min ago project-db-backup-check.timer project-db-backup.service
+
+2 timers listed.

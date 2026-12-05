@@ -1,0 +1,36 @@
+{
+    "label":  "s2-app2-cacheon-r1",
+    "expected_app_count":  2,
+    "round":  1,
+    "observed_servers_before":  [
+                                    "project-app01-32223745",
+                                    "project-app02-32223745"
+                                ],
+    "cache_condition":  "ON expected; verify observed HIT/MISS/OFF/BYPASS counters in the results",
+    "idle_started_at_utc":  "2026-12-03T17:22:12.2629649+00:00",
+    "minimum_idle_wait_seconds":  70,
+    "started_at_utc":  "2026-12-03T17:23:23.3762397+00:00",
+    "ended_at_utc":  "2026-12-03T17:26:24.9565034+00:00",
+    "k6_exit_code":  0,
+    "prometheus_range_start":  1796318543,
+    "prometheus_range_end":  1796318785,
+    "prometheus_step_seconds":  5,
+    "metrics_saved":  [
+                          "cpu_percent",
+                          "memory_used_percent",
+                          "memory_available_bytes",
+                          "up"
+                      ],
+    "metrics_errors":  [
+
+                       ],
+    "execution_error":  null,
+    "postflight_error":  null,
+    "script_reference":  "s2-app1-cacheon-r1 snapshots; lookup inputs are randomly sampled, not an identical request sequence",
+    "observation_scope":  "Windows client through an SSH tunnel to the VIP; APP routing checked before and after, not continuously",
+    "console_stream_order":  "console.txt concatenates stdout then stderr; the original streams are saved separately",
+    "observed_servers_after":  [
+                                   "project-app01-32223745",
+                                   "project-app02-32223745"
+                               ]
+}

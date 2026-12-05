@@ -1,0 +1,16 @@
+SOURCE: User-provided PowerShell output in this conversation.
+STATUS: TRANSCRIPT ONLY; original rebuild-static-checks.txt and actual screenshot were not accessible.
+CONTEXT: Downloads/project-rebuild-draft/terraform; output timestamp below is KST.
+
+2026-12-03T02:36:43.6171659+09:00
+Terraform v1.17.2
+on windows_amd64
++ provider registry.terraform.io/cloudstack/cloudstack v0.5.0
+
+TFLint version 0.66.0
++ ruleset.terraform (0.17.0-bundled)
+fmt_exit_code=0
+Success! The configuration is valid.
+
+validate_exit_code=0
+tflint_exit_code=0

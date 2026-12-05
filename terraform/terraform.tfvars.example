@@ -1,0 +1,11 @@
+# Copy to terraform.tfvars locally; supply your own credentials and environment IDs.
+api_url             = "https://dku.kloud.zone/client/api"
+api_key             = "REPLACE_LOCALLY"
+secret_key          = "REPLACE_LOCALLY"
+small_offering_id   = "REPLACE_WITH_SMALL_OFFERING_ID"
+medium_offering_id  = "REPLACE_WITH_MEDIUM_OFFERING_ID"
+template_id         = "REPLACE_WITH_UBUNTU_24_04_TEMPLATE_ID"
+network_offering_id = "REPLACE_WITH_ISOLATED_NETWORK_OFFERING_ID"
+# Network-specific: rediscover after recreating the network; do not reuse blindly.
+router_ip           = "REPLACE_WITH_SOURCE_NAT_IP"
+router_ip_id        = "REPLACE_WITH_SOURCE_NAT_IP_ID"

@@ -1,0 +1,29 @@
+2026-12-03T10:27:11+00:00
+project-app01-32223745
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100    69  100    69    0     0   2555      0 --:--:-- --:--:-- --:--:--  2653
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 03 Dec 2026 10:27:11 GMT
+Content-Type: application/json
+Content-Length: 69
+Connection: keep-alive
+Cache-Control: no-store
+X-Upstream: 192.168.50.20:8000
+
+{"database":"ok","server":"project-app01-32223745","status":"ready"}
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100   255  100   200  100    55   1228    337 --:--:-- --:--:-- --:--:--  1574
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Thu, 03 Dec 2026 10:27:11 GMT
+Content-Type: application/json
+Content-Length: 200
+Connection: keep-alive
+X-Cache: MISS
+Cache-Control: no-store
+X-Upstream: 192.168.50.21:8000
+
+{"applicant_name":"\uac00\uc0c1\ud559\uc0dd1","application_no":"20260001","department":"\ucef4\ud4e8\ud130\uacf5\ud559\uacfc","result":"accepted","server":"project-app02-32223745","waitlist_no":null}

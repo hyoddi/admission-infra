@@ -1,0 +1,77 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "SYNTHETIC_TEST_FIXTURE",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "cloudstack_firewall.ssh",
+          "mode": "managed",
+          "type": "cloudstack_firewall",
+          "values": {
+            "rule": [
+              {
+                "protocol": "tcp",
+                "ports": [
+                  "2201",
+                  "2202",
+                  "2210",
+                  "2211",
+                  "2230"
+                ],
+                "cidr_list": [
+                  "10.0.0.10/32"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "address": "cloudstack_instance.app01",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.app02",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.data01",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.lb01",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.lb02",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        }
+      ]
+    }
+  },
+  "resource_changes": [],
+  "_policy_export": {
+    "source_sha256": "e5c218122612145bec1cea2f4ad0593b6585b9eb057cf8e6346e7d677753649f",
+    "scope": "selected policy fields only; not a full Terraform plan"
+  }
+}

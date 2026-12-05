@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "policies": [
+    "P001",
+    "P002"
+  ],
+  "checked_vm_count": 5,
+  "checked_ssh_rule_count": 1,
+  "violations": [
+    {
+      "policy": "P002",
+      "resource": "cloudstack_instance.app01",
+      "message": "Root disk must be known and between 1 and 20 GiB"
+    }
+  ],
+  "evidence_kind": "mutated_policy_input",
+  "expected_rejection": true,
+  "original_input_sha256": "d2b6a8858e5fbef686605458b18d88a8526a15b0247a763820e7f833421d6605"
+}

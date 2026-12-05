@@ -1,0 +1,63 @@
+cloudstack_network.project: Creating...
+cloudstack_network.project: Creation complete after 1s [id=[RESOURCE-ID]]
+cloudstack_instance.app01: Creating...
+cloudstack_instance.app02: Creating...
+cloudstack_instance.lb02: Creating...
+cloudstack_instance.lb01: Creating...
+cloudstack_instance.data01: Creating...
+cloudstack_egress_firewall.project: Creating...
+cloudstack_instance.lb02: Still creating... [00m10s elapsed]
+cloudstack_instance.app02: Still creating... [00m10s elapsed]
+cloudstack_instance.lb01: Still creating... [00m10s elapsed]
+cloudstack_instance.app01: Still creating... [00m10s elapsed]
+cloudstack_instance.data01: Still creating... [00m10s elapsed]
+cloudstack_instance.app02: Still creating... [00m20s elapsed]
+cloudstack_instance.lb02: Still creating... [00m20s elapsed]
+cloudstack_instance.lb01: Still creating... [00m20s elapsed]
+cloudstack_instance.app01: Still creating... [00m20s elapsed]
+cloudstack_instance.data01: Still creating... [00m20s elapsed]
+cloudstack_instance.lb01: Still creating... [00m30s elapsed]
+cloudstack_instance.app02: Still creating... [00m30s elapsed]
+cloudstack_instance.lb02: Still creating... [00m30s elapsed]
+cloudstack_instance.app01: Still creating... [00m30s elapsed]
+cloudstack_instance.data01: Still creating... [00m30s elapsed]
+cloudstack_instance.app02: Still creating... [00m40s elapsed]
+cloudstack_instance.lb02: Still creating... [00m40s elapsed]
+cloudstack_instance.lb01: Still creating... [00m40s elapsed]
+cloudstack_instance.app01: Still creating... [00m40s elapsed]
+cloudstack_instance.data01: Still creating... [00m40s elapsed]
+cloudstack_instance.lb01: Creation complete after 45s [id=[RESOURCE-ID]]
+cloudstack_instance.app01: Creation complete after 45s [id=[RESOURCE-ID]]
+cloudstack_instance.app02: Creation complete after 45s [id=[RESOURCE-ID]]
+cloudstack_instance.data01: Creation complete after 45s [id=[RESOURCE-ID]]
+cloudstack_instance.lb02: Still creating... [00m50s elapsed]
+cloudstack_instance.lb02: Creation complete after 55s [id=[RESOURCE-ID]]
+
+Warning: Applied changes may be incomplete
+
+The plan was created with the -target option in effect, so some changes
+requested in the configuration may have been ignored and the output values
+may not be fully updated. Run the following command to verify that no other
+changes are pending:
+    terraform plan
+
+Note that the -target option is not suitable for routine use, and is provided
+only for exceptional situations such as recovering from errors or mistakes,
+or when Terraform specifically suggests to use it as part of an error
+message.
+terraform : 
+위치 줄:1 문자:1
++ terraform apply -no-color tfplan-bootstrap 2>&1 |
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Error: 1 error occurred:
+	* Undefined error: {"errorcode":530,"errortext":"Failed to create firewall rule"}
+
+
+
+  with cloudstack_egress_firewall.project,
+  on egress.tf line 1, in resource "cloudstack_egress_firewall" "project":
+   1: resource "cloudstack_egress_firewall" "project" {
+

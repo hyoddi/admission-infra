@@ -1,0 +1,5 @@
+digraph G {graph [rankdir=TB,bgcolor="white",pad="0.15",nodesep="0.35",ranksep="0.25"]; node [shape=box,style="solid",fillcolor="white",color="black",fontname="Noto Serif CJK KR",fontsize=12,margin="0.14,0.09"]; edge [color="black",fontname="Noto Serif CJK KR",fontsize=10];normal[label="평상시 LB1 활성 / LB2 대기"];stop[label="LB1 Nginx 정지
+LB1 실제 조회 감시 / LB2 VIP 관측"];detect[label="Keepalived 검사 실패
+LB1 VIP 해제"];move[label="LB2 VIP 인계
+응답 재개"];repair[label="LB1 Nginx 시작
+VIP 복귀 확인"];normal->stop->detect->move->repair;}

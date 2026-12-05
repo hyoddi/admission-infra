@@ -1,0 +1,22 @@
+{
+  "logo": {
+    "source_name": "image(20261203-141309).webp",
+    "sha256": "3d5064142ff9fac464e275d1e5029198a1fe26fa2f2be8c917102c3a95305f28",
+    "original_dimensions": [
+      330,
+      126
+    ],
+    "asset": "assets/dankook-logo-original.webp",
+    "pdf_placement": "원본 비율 유지. 원본 바이트 보존. PDF에서 검정 배경색만 투명색으로 지정."
+  },
+  "course": "인프라 설계 및 구축",
+  "professor": "남재현",
+  "student_number": "32223745",
+  "name": "이효빈",
+  "reference": "image(20261203-141059).webp",
+  "heading_style": "Noto Serif CJK KR Bold 15pt / 11.5pt",
+  "body_style": "Noto Serif CJK KR 10pt·줄 간격 12pt",
+  "cover_heading_style": "Noto Serif CJK KR Regular 18pt",
+  "cover_metadata_style": "Noto Serif CJK KR Regular 10pt",
+  "toc_style": "12pt; 대제목에만 쪽 번호"
+}

@@ -1,0 +1,12 @@
+{
+  "checked_at_utc": "2026-12-04T02:12:49.135378+00:00",
+  "node": "project-app02-32223745",
+  "postgresql": {
+    "authenticated": true,
+    "applicants": 1003
+  },
+  "redis": {
+    "authenticated_ping": true
+  },
+  "all_passed": true
+}

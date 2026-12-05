@@ -1,0 +1,26 @@
+{
+  "checked_at_utc": "2026-12-04T02:19:40.856983+00:00",
+  "node": "project-lb01-32223745",
+  "app_database_ready_before": true,
+  "probes": [
+    {
+      "started_at_utc": "2026-12-04T02:19:40.903460+00:00",
+      "destination_port": 5432,
+      "source_port": 33625,
+      "tcp_connected": false,
+      "error_type": "TimeoutError",
+      "errno": null,
+      "duration_ms": 3002.975
+    },
+    {
+      "started_at_utc": "2026-12-04T02:19:43.906517+00:00",
+      "destination_port": 6379,
+      "source_port": 58991,
+      "tcp_connected": false,
+      "error_type": "TimeoutError",
+      "errno": null,
+      "duration_ms": 3003.558
+    }
+  ],
+  "app_database_ready_after": true
+}

@@ -1,0 +1,18 @@
+cloudstack_port_forward.app01_ssh: Creating...
+cloudstack_port_forward.app01_ssh: Creation complete after 6s [id=[RESOURCE-ID]]
+cloudstack_firewall.ssh: Creating...
+cloudstack_firewall.ssh: Creation complete after 6s [id=[RESOURCE-ID]]
+
+Apply complete! Resources: 2 added, 0 changed, 0 destroyed.
+
+Outputs:
+
+app01_ip = "[ADDRESS]"
+app02_ip = "[ADDRESS]"
+data01_ip = "[ADDRESS]"
+lb01_ip = "[ADDRESS]"
+lb02_ip = "[ADDRESS]"
+network_id = "[RESOURCE-ID]"
+router_ip = "[ADDRESS]"
+router_ip_id = "[RESOURCE-ID]"
+zone_id = "[RESOURCE-ID]"

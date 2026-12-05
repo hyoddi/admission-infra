@@ -1,0 +1,25 @@
+2026-12-04T02:04:20+00:00
+project-data01-32223745
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), disabled (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    10.0.0.10                 
+5432/tcp                   ALLOW IN    192.168.50.20             
+5432/tcp                   ALLOW IN    192.168.50.21             
+6379/tcp                   ALLOW IN    192.168.50.20             
+6379/tcp                   ALLOW IN    192.168.50.21             
+
+State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess                                
+LISTEN 0      200        127.0.0.1:5432      0.0.0.0:*    users:(("postgres",pid=6039,fd=6))    
+LISTEN 0      200    192.168.50.30:5432      0.0.0.0:*    users:(("postgres",pid=6039,fd=7))    
+LISTEN 0      511        127.0.0.1:6379      0.0.0.0:*    users:(("redis-server",pid=6027,fd=6))
+LISTEN 0      511    192.168.50.30:6379      0.0.0.0:*    users:(("redis-server",pid=6027,fd=7))
+ can_select | can_insert | can_update | can_delete 
+------------+------------+------------+------------
+ t          | f          | f          | f
+(1 row)
+

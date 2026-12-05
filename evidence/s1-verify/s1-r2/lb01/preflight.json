@@ -1,0 +1,90 @@
+{
+  "mode": "read_only_check",
+  "checked_at_utc": "2026-12-03T16:28:53.361125+00:00",
+  "node": "lb01",
+  "ntp_synchronized": "yes",
+  "checks": {
+    "nginx_active": true,
+    "keepalived_active": true,
+    "lb01_owns_vip": true,
+    "app01_ready": true,
+    "app02_ready": true,
+    "lb02_ready": true,
+    "vip_ready": true,
+    "vip_lookup": true
+  },
+  "all_passed": true,
+  "probes": [
+    {
+      "utc_started": "2026-12-03T16:28:53.047366+00:00",
+      "utc_completed": "2026-12-03T16:28:53.079970+00:00",
+      "target": "app01",
+      "kind": "ready",
+      "start_s": 0.0,
+      "end_s": 0.032609,
+      "duration_ms": 32.609,
+      "http_status": 200,
+      "valid": true,
+      "app": "app01",
+      "cache": null,
+      "error": null
+    },
+    {
+      "utc_started": "2026-12-03T16:28:53.080014+00:00",
+      "utc_completed": "2026-12-03T16:28:53.113453+00:00",
+      "target": "app02",
+      "kind": "ready",
+      "start_s": 0.0,
+      "end_s": 0.033435,
+      "duration_ms": 33.435,
+      "http_status": 200,
+      "valid": true,
+      "app": "app02",
+      "cache": null,
+      "error": null
+    },
+    {
+      "utc_started": "2026-12-03T16:28:53.113493+00:00",
+      "utc_completed": "2026-12-03T16:28:53.142281+00:00",
+      "target": "lb02",
+      "kind": "ready",
+      "start_s": 0.0,
+      "end_s": 0.028782,
+      "duration_ms": 28.782,
+      "http_status": 200,
+      "valid": true,
+      "app": "app02",
+      "cache": null,
+      "error": null
+    },
+    {
+      "utc_started": "2026-12-03T16:28:53.142360+00:00",
+      "utc_completed": "2026-12-03T16:28:53.165839+00:00",
+      "target": "vip",
+      "kind": "ready",
+      "start_s": 0.0,
+      "end_s": 0.023477,
+      "duration_ms": 23.477,
+      "http_status": 200,
+      "valid": true,
+      "app": "app01",
+      "cache": null,
+      "error": null
+    },
+    {
+      "utc_started": "2026-12-03T16:28:53.165884+00:00",
+      "utc_completed": "2026-12-03T16:28:53.361057+00:00",
+      "target": "vip",
+      "kind": "lookup",
+      "start_s": 0.0,
+      "end_s": 0.195167,
+      "duration_ms": 195.167,
+      "http_status": 200,
+      "valid": true,
+      "app": "app02",
+      "cache": "MISS",
+      "error": null
+    }
+  ],
+  "service_changes": false
+}

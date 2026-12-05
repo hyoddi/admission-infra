@@ -1,0 +1,22 @@
+test_approved_project_passes (__main__.PolicyTests.test_approved_project_passes) ... ok
+test_cli_exit_codes_and_negative_exercises (__main__.PolicyTests.test_cli_exit_codes_and_negative_exercises) ... ok
+test_disk_above_boundary_rejected (__main__.PolicyTests.test_disk_above_boundary_rejected) ... ok
+test_empty_sources_not_treated_as_safe (__main__.PolicyTests.test_empty_sources_not_treated_as_safe) ... ok
+test_errored_plan_cannot_pass (__main__.PolicyTests.test_errored_plan_cannot_pass) ... ok
+test_export_does_not_include_provider_variables (__main__.PolicyTests.test_export_does_not_include_provider_variables) ... ok
+test_missing_disk_rejected (__main__.PolicyTests.test_missing_disk_rejected) ... ok
+test_nested_child_module_is_also_checked (__main__.PolicyTests.test_nested_child_module_is_also_checked) ... ok
+test_overbroad_management_subnet_rejected (__main__.PolicyTests.test_overbroad_management_subnet_rejected) ... ok
+test_public_web_rule_not_confused_with_ssh (__main__.PolicyTests.test_public_web_rule_not_confused_with_ssh) ... ok
+test_ranged_ssh_ports_rejected (__main__.PolicyTests.test_ranged_ssh_ports_rejected) ... ok
+test_targeted_or_empty_plan_cannot_pass (__main__.PolicyTests.test_targeted_or_empty_plan_cannot_pass) ... ok
+test_unknown_after_attribute_rejected (__main__.PolicyTests.test_unknown_after_attribute_rejected) ... ok
+test_unknown_rules_rejected (__main__.PolicyTests.test_unknown_rules_rejected) ... ok
+test_world_ipv4_ssh_rejected (__main__.PolicyTests.test_world_ipv4_ssh_rejected) ... ok
+test_world_ipv6_ssh_rejected (__main__.PolicyTests.test_world_ipv6_ssh_rejected) ... ok
+test_zero_disk_rejected (__main__.PolicyTests.test_zero_disk_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.180s
+
+OK

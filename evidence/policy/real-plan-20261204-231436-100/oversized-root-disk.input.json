@@ -1,0 +1,106 @@
+{
+  "format_version": "1.2",
+  "terraform_version": "1.17.2",
+  "planned_values": {
+    "root_module": {
+      "resources": [
+        {
+          "address": "cloudstack_firewall.ssh",
+          "mode": "managed",
+          "type": "cloudstack_firewall",
+          "values": {
+            "rule": [
+              {
+                "protocol": "tcp",
+                "ports": [
+                  "2201",
+                  "2202",
+                  "2210",
+                  "2211",
+                  "2230"
+                ],
+                "cidr_list": [
+                  "10.0.0.10/32"
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "address": "cloudstack_instance.app01",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 21
+          }
+        },
+        {
+          "address": "cloudstack_instance.app02",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.data01",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.lb01",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_instance.lb02",
+          "mode": "managed",
+          "type": "cloudstack_instance",
+          "values": {
+            "root_disk_size": 20
+          }
+        },
+        {
+          "address": "cloudstack_port_forward.app01_ssh",
+          "mode": "managed",
+          "type": "cloudstack_port_forward",
+          "values": {
+            "forward": [
+              {
+                "private_port": 22,
+                "public_port": 2201
+              },
+              {
+                "private_port": 22,
+                "public_port": 2202
+              },
+              {
+                "private_port": 22,
+                "public_port": 2210
+              },
+              {
+                "private_port": 22,
+                "public_port": 2211
+              },
+              {
+                "private_port": 22,
+                "public_port": 2230
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "resource_changes": [],
+  "_policy_export": {
+    "source_sha256": "d2b6a8858e5fbef686605458b18d88a8526a15b0247a763820e7f833421d6605",
+    "scope": "selected policy fields only; not a full Terraform plan"
+  }
+}

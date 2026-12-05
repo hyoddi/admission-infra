@@ -1,0 +1,32 @@
+global:
+  scrape_interval: 5s
+  scrape_timeout: 3s
+  evaluation_interval: 5s
+
+scrape_configs:
+  - job_name: prometheus
+    static_configs:
+      - targets: ['127.0.0.1:9090']
+
+  - job_name: project_nodes
+    static_configs:
+      - targets: ['192.168.50.10:9100']
+        labels:
+          node: lb01
+          role: lb
+      - targets: ['192.168.50.11:9100']
+        labels:
+          node: lb02
+          role: lb
+      - targets: ['192.168.50.20:9100']
+        labels:
+          node: app01
+          role: app
+      - targets: ['192.168.50.21:9100']
+        labels:
+          node: app02
+          role: app
+      - targets: ['127.0.0.1:9100']
+        labels:
+          node: data01
+          role: data

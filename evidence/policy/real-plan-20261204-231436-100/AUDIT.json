@@ -1,0 +1,23 @@
+{
+  "checked_source": "uploaded policy-evidence-20261204-231436-100.zip",
+  "actual_plan_checked_at_utc": "2026-12-04T14:14:39.632811+00:00",
+  "terraform_plan_exit_code": 0,
+  "policy_exit_code": 0,
+  "actual_source_tf_hashes_all_match_submission": true,
+  "source_tf_files_checked": 10,
+  "selected_baseline_recomputed_pass": true,
+  "negative_cases": {
+    "world-open-ssh": {
+      "recomputed_expected_policy": "P001",
+      "recomputed_passed": false,
+      "original_result_matches": true
+    },
+    "oversized-root-disk": {
+      "recomputed_expected_policy": "P002",
+      "recomputed_passed": false,
+      "original_result_matches": true
+    }
+  },
+  "infrastructure_applied": false,
+  "scope": "Original full plan was checked on user PC. Only selected fields and original digest retained for review. Local recomputation is of selected inputs, not re-querying CloudStack."
+}

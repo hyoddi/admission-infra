@@ -1,0 +1,21 @@
+{
+  "evidence_kind": "local_synthetic_and_mock_tests_only",
+  "tested_at_utc": "2026-12-04T13:57:24.995785+00:00",
+  "real_terraform_plan_tested": false,
+  "real_database_restore_tested": false,
+  "policy_unit_tests": 17,
+  "restore_dispatch_tests": 2,
+  "commands": [
+    {
+      "command": "python3 tests/test_plan_policy.py",
+      "exit_code": 0,
+      "kind": "synthetic_unit_tests"
+    },
+    {
+      "command": "python3 tests/test_restore_dispatch.py",
+      "exit_code": 0,
+      "kind": "mock_dispatch_no_real_database"
+    }
+  ],
+  "checker_sha256": "db06d4f53919e71c0fa93f04507ca9580b56f9dbd165abd11d4ce26d54a1c197"
+}

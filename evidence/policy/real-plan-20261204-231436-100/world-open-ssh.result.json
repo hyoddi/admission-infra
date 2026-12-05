@@ -1,0 +1,19 @@
+{
+  "passed": false,
+  "policies": [
+    "P001",
+    "P002"
+  ],
+  "checked_vm_count": 5,
+  "checked_ssh_rule_count": 1,
+  "violations": [
+    {
+      "policy": "P001",
+      "resource": "cloudstack_firewall.ssh",
+      "message": "SSH ingress exceeds the approved management source"
+    }
+  ],
+  "evidence_kind": "mutated_policy_input",
+  "expected_rejection": true,
+  "original_input_sha256": "d2b6a8858e5fbef686605458b18d88a8526a15b0247a763820e7f833421d6605"
+}

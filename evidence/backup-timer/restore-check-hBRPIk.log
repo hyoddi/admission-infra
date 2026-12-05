@@ -1,0 +1,21 @@
+/var/backups/project-db-scheduled/project_db_20261204T011003Z_18654.dump: OK
+VERIFY_DB=project_sched_restore_20261204T015951Z_19162
+SOURCE_BEFORE:
+applicants|1003|bb52a2719c9164355c3c2fe5417a8651
+announcement|1|d8d01d5c97659923cd0139358ccd30af
+RESTORED:
+applicants|1003|bb52a2719c9164355c3c2fe5417a8651
+announcement|1|d8d01d5c97659923cd0139358ccd30af
+ restored_applicants 
+---------------------
+                1003
+(1 row)
+
+ application_no |   result   | waitlist_no 
+----------------+------------+-------------
+ 20260001       | accepted   |            
+ 20260002       | rejected   |            
+ 20260003       | waitlisted |           7
+(3 rows)
+
+RESTORE_CHECK_PASSED

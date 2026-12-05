@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>모의 대학 합격자 조회</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f3f5fa;color:#17243b;font-family:system-ui,sans-serif}
+main{max-width:520px;margin:70px auto;padding:32px;background:white;border-radius:20px;box-shadow:0 12px 40px #18274312}
+.tag{color:#315bd6;font-size:13px;font-weight:700}
+h1{font-size:27px;margin:12px 0}
+p{line-height:1.6;color:#647087}
+#notice{padding:14px;background:#f1f5ff;border-radius:10px;font-size:14px}
+label{display:block;margin:22px 0 8px;font-weight:600}
+input{width:100%;padding:13px;border:1px solid #ccd3df;border-radius:9px;font-size:16px}
+button{width:100%;margin-top:25px;padding:14px;border:0;border-radius:9px;background:#315bd6;color:white;font-size:16px;cursor:pointer}
+button:disabled{background:#a5afc4;cursor:default}
+#result{margin-top:24px;padding:20px;border:1px solid #dbe2ef;border-radius:12px;white-space:pre-line;line-height:1.8}
+small{display:block;margin-top:24px;line-height:1.7;color:#768198}
+@media(max-width:560px){main{margin:24px 16px;padding:24px}}
+</style>
+</head>
+<body>
+<main>
+<div class="tag">모의 서비스 · 가상 데이터</div>
+<h1 id="title">대학 합격자 조회</h1>
+<p>수험번호와 조회 비밀번호를 입력해 주세요.</p>
+<div id="notice" role="status">발표 정보를 확인하고 있습니다.</div>
+
+<form id="form">
+<label for="number">수험번호</label>
+<input id="number" type="text" maxlength="32"
+       placeholder="예: 20260001" required>
+
+<label for="password">조회 비밀번호</label>
+<input id="password" type="password" maxlength="256"
+       autocomplete="current-password" required>
+
+<button id="submit" type="submit" disabled>결과 조회</button>
+</form>
+
+<div id="result" role="status" hidden></div>
+<small>실제 대학의 입시 결과와 무관한 인프라 실습용 서비스입니다.</small>
+</main>
+
+<script>
+const notice = document.querySelector("#notice");
+const result = document.querySelector("#result");
+const button = document.querySelector("#submit");
+let isOpen = false;
+let busy = false;
+
+async function refreshAnnouncement() {
+  try {
+    const response = await fetch("/api/announcement", {cache: "no-store"});
+    if (!response.ok) throw new Error("announcement");
+    const data = await response.json();
+
+    document.querySelector("#title").textContent = data.title;
+    isOpen = data.is_open;
+    const release = new Date(data.release_at).toLocaleString("ko-KR", {
+      timeZone: "Asia/Seoul"
+    });
+    notice.textContent = isOpen
+      ? "합격자 발표가 공개되었습니다."
+      : `아직 발표 전입니다. 공개 시각: ${release} (한국 시간)`;
+  } catch {
+    isOpen = false;
+    notice.textContent = "발표 정보를 가져오지 못했습니다. 잠시 후 다시 확인합니다.";
+  }
+  button.disabled = !isOpen || busy;
+}
+
+document.querySelector("#form").addEventListener("submit", async (event) => {
+  event.preventDefault();
+  if (!isOpen || busy) return;
+
+  busy = true;
+  button.disabled = true;
+  result.hidden = false;
+  result.textContent = "조회 중입니다.";
+
+  try {
+    const response = await fetch("/api/results/lookup", {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      cache: "no-store",
+      body: JSON.stringify({
+        application_no: document.querySelector("#number").value.trim(),
+        password: document.querySelector("#password").value
+      })
+    });
+    const data = await response.json();
+
+    if (!response.ok) {
+      const messages = {
+        invalid_credentials: "수험번호 또는 비밀번호를 확인해 주세요.",
+        not_released: "아직 발표 시각이 아닙니다.",
+        invalid_request: "입력 내용을 확인해 주세요.",
+        database_unavailable: "일시적으로 조회할 수 없습니다. 잠시 후 다시 시도해 주세요."
+      };
+      result.textContent = messages[data.error] || "조회에 실패했습니다.";
+      if (data.error === "not_released") await refreshAnnouncement();
+      return;
+    }
+
+    const labels = {
+      accepted: "합격",
+      rejected: "불합격",
+      waitlisted: `예비 ${data.waitlist_no}번`
+    };
+    result.textContent =
+      `${data.applicant_name}님의 조회 결과\n` +
+      `수험번호: ${data.application_no}\n` +
+      `지원 학과: ${data.department}\n` +
+      `결과: ${labels[data.result] || data.result}`;
+  } catch {
+    result.textContent = "서버에 연결하지 못했습니다. 잠시 후 다시 시도해 주세요.";
+  } finally {
+    busy = false;
+    button.disabled = !isOpen;
+  }
+});
+
+refreshAnnouncement();
+setInterval(refreshAnnouncement, 15000);
+</script>
+</body>
+</html>

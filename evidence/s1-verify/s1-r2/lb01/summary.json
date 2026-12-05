@@ -1,0 +1,99 @@
+{
+  "phases": {
+    "ready_baseline": {
+      "issued": 21,
+      "valid": 21,
+      "failed": 0,
+      "valid_rate": 1.0,
+      "p95_all_completed_ms": 29.681,
+      "apps": [
+        "app01",
+        "app02"
+      ]
+    },
+    "ready_fault": {
+      "issued": 39,
+      "valid": 36,
+      "failed": 3,
+      "valid_rate": 0.9230769230769231,
+      "p95_all_completed_ms": 39.84,
+      "apps": [
+        "app01",
+        "app02"
+      ]
+    },
+    "ready_recovery": {
+      "issued": 60,
+      "valid": 60,
+      "failed": 0,
+      "valid_rate": 1.0,
+      "p95_all_completed_ms": 36.634,
+      "apps": [
+        "app01",
+        "app02"
+      ]
+    },
+    "lookup_baseline": {
+      "issued": 21,
+      "valid": 21,
+      "failed": 0,
+      "valid_rate": 1.0,
+      "p95_all_completed_ms": 174.472,
+      "apps": [
+        "app01",
+        "app02"
+      ]
+    },
+    "lookup_fault": {
+      "issued": 39,
+      "valid": 36,
+      "failed": 3,
+      "valid_rate": 0.9230769230769231,
+      "p95_all_completed_ms": 215.83,
+      "apps": [
+        "app01",
+        "app02"
+      ]
+    },
+    "lookup_recovery": {
+      "issued": 60,
+      "valid": 59,
+      "failed": 1,
+      "valid_rate": 0.9833333333333333,
+      "p95_all_completed_ms": 175.782,
+      "apps": [
+        "app01",
+        "app02"
+      ]
+    }
+  },
+  "stop_request_to_first_valid_lookup_seconds": 5.12691,
+  "stop_confirmed_to_first_valid_lookup_seconds": 4.974858,
+  "stop_request_to_three_valid_lookup_observed_seconds": 6.123504,
+  "stop_request_to_local_vip_absence_observed_seconds": 3.956729,
+  "start_request_to_local_vip_return_observed_seconds": 7.99936,
+  "goals_set_before_run": {
+    "first_valid_lookup_seconds": 10,
+    "local_vip_return_seconds": 20
+  },
+  "lookup_recovery_goal_met": true,
+  "local_vip_return_goal_met": true,
+  "limits": [
+    "One-second nominal HTTP/state sampling; not an exact physical failure timestamp.",
+    "Same-host monotonic clock measures action-to-observed-response.",
+    "This tests nginx process stop/start, not LB VM loss or total-service disaster RTO.",
+    "Use the separate LB2 watch evidence to corroborate actual VIP ownership."
+  ],
+  "completed_at_utc": "2026-12-03T16:30:53.443290+00:00",
+  "controller": {
+    "aborted_before_fault": false,
+    "restored": true,
+    "error": null,
+    "recovery_timer_left_for_fallback": false
+  },
+  "observer_error": null,
+  "probes_not_issued": 0,
+  "final_nginx_active": true,
+  "final_lb01_owns_vip": true,
+  "experiment_completed": true
+}

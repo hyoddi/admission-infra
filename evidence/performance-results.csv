@@ -1,0 +1,9 @@
+﻿test,category,requests,observed_rps,avg_ms,p95_ms,http_error_rate,lookup_error_rate,dropped,cache_hits,cache_misses,cache_off,hit_percent,p95_goal_pass,source
+app1-cacheoff-10rps-vu50,primary,1201,9.904528525936119,1398.5192390507896,3271.9522,0,0,0,0,0,1201,,False,load/app1-cacheoff-10rps-vu50-summary.json
+app1-cacheon-10rps,exploratory,1196,9.961073498994297,421.66895602006605,1145.767175,0,0,4,382,814,0,31.93979933110368,True,load/app1-cacheon-10rps-summary.json
+app1-cacheon-10rps-vu50,primary,1201,9.817597033620169,1352.0687697751887,3372.8369,0,0,0,373,828,0,31.05745212323064,False,load/app1-cacheon-10rps-vu50-summary.json
+app2-cacheoff-10rps-vu50,primary,1201,9.991074484839569,210.09209708576202,303.9006,0,0,0,0,0,1201,,True,load/app2-cacheoff-10rps-vu50-summary.json
+app2-cacheon-10rps,exploratory,1201,9.991111072363088,222.47719458784334,271.9089,0,0,0,378,823,0,31.473771856786012,True,load/app2-cacheon-10rps-summary.json
+app2-cacheon-10rps-vu50,primary,1201,9.991811639644908,224.1790850957536,277.3541,0,0,0,365,836,0,30.391340549542047,True,load/app2-cacheon-10rps-vu50-summary.json
+s2-app2-cacheon,surge,995,5.505201274604257,228.76378804020132,297.84946,0,0,0,287,708,0,28.844221105527637,True,load/s2-app2-cacheon-summary.json
+smoke,exploratory,31,1.0262447155804317,247.94773225806455,321.31335,0,0,0,0,31,0,0.0,True,load/smoke-summary.json

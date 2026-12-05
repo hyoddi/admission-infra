@@ -1,0 +1,34 @@
+# 비밀 설정
+.env
+.env.*
+!.env.example
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+db.pgpass
+.pgpass
+.redis-password
+*.pem
+*.key
+
+# Terraform 상태·임시 파일
+.terraform/
+*.tfstate
+*.tfstate.*
+tfplan*
+*.tfplan
+crash.log
+
+# 비공개 백업
+private-backups/
+project-backups/
+*.dump
+
+# 의존성·캐시
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.DS_Store
+Thumbs.db

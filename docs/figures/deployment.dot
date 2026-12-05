@@ -1,0 +1,7 @@
+digraph G {graph [rankdir=TB,bgcolor="white",pad="0.15",nodesep="0.35",ranksep="0.25"]; node [shape=box,style="solid",fillcolor="white",color="black",fontname="Noto Serif CJK KR",fontsize=12,margin="0.14,0.09"]; edge [color="black",fontname="Noto Serif CJK KR",fontsize=10];graph [rankdir=LR];check[label="fmt · validate · TFLint
+plan 확인"];infra[label="Terraform apply
+네트워크·VM·보안 규칙"];data[label="DATA 설치
+역할·스키마·비밀 설정"];app[label="APP1 · APP2 설치
+DB·Redis 인증 설정"];lb[label="LB 설치
+VIP·분산 확인"];verify[label="조회·수집 대상 확인
+최종 전체 plan"];check->infra;infra->data;data->app;app->lb;lb->verify;{rank=same;check;app;lb;}{rank=same;infra;data;verify;}check->app[style=invis];data->verify[style=invis];}

@@ -1,0 +1,5 @@
+cloudstack_network.project: Destroying... [id=[RESOURCE-ID]]
+cloudstack_network.project: Still destroying... [id=[RESOURCE-ID], 00m10s elapsed]
+cloudstack_network.project: Destruction complete after 10s
+
+Apply complete! Resources: 0 added, 0 changed, 1 destroyed.

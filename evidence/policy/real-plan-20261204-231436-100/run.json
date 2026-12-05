@@ -1,0 +1,51 @@
+﻿{
+    "terraform_plan_exit_code":  0,
+    "evidence_kind":  "actual_terraform_plan_with_local_negative_mutations",
+    "checked_at_utc":  "2026-12-04T14:14:39.6525105+00:00",
+    "negative_tests_change":  "Copied selected JSON inputs only; no Terraform or live configuration changes",
+    "private_plan_retained":  false,
+    "source_tf_hashes":  [
+                             {
+                                 "sha256":  "909A5BC596B915A2BA2B4DB8E656E1AE64F560DD22FA68D176E6171CB0567FE3",
+                                 "file":  "access.tf"
+                             },
+                             {
+                                 "sha256":  "F8CE0E3CF5278632336DB5FA0C76C0A7D724278768A91B8A7023204737330F04",
+                                 "file":  "app02.tf"
+                             },
+                             {
+                                 "sha256":  "715236D57FC8F9B23E686EF433944A4E38A5233431D859AF3004B6AE90C8B162",
+                                 "file":  "check.tf"
+                             },
+                             {
+                                 "sha256":  "CE5ED1E684C61DE7A0E471C380C6E6AAEA709E592CFB8F68D4671F155230B951",
+                                 "file":  "egress.tf"
+                             },
+                             {
+                                 "sha256":  "B33DA68E07B53038F2E1F9F2E132EA6D6F2EF30F895E4BA73C4F0140C3586CFC",
+                                 "file":  "lb01.tf"
+                             },
+                             {
+                                 "sha256":  "B9AC222D311BBB46E4D2974C34DDEF30EAF9DC84D1BA5ACA649F4DCB041F05A5",
+                                 "file":  "lb02.tf"
+                             },
+                             {
+                                 "sha256":  "D68A37BBDDA2070D92B5751583129CA2DBDAC354EEF5CD3E6DFA8ED8B3C37EDB",
+                                 "file":  "main.tf"
+                             },
+                             {
+                                 "sha256":  "4E2BD873969AEE88387CBD7B32D247788C0D26215945F2B01F2E70C79B67BC4F",
+                                 "file":  "outputs.tf"
+                             },
+                             {
+                                 "sha256":  "06627037BCBEA4BBC18D6F4FE4B622BF475A2C1F203043E3E85135452D1779DC",
+                                 "file":  "resources.tf"
+                             },
+                             {
+                                 "sha256":  "CC590595BE8A6ADED848B5AC104DB6E103A672FD5441EA34682E0CA968F54206",
+                                 "file":  "variables.tf"
+                             }
+                         ],
+    "infrastructure_applied":  false,
+    "policy_exit_code":  0
+}

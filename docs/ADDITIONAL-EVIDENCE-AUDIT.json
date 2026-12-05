@@ -1,0 +1,28 @@
+{
+  "security": {
+    "status": "matched",
+    "allowed_nodes": [
+      "app01",
+      "app02"
+    ],
+    "blocked_node": "lb01",
+    "tcp_tests": 2,
+    "ufw_records_including_retransmits": 6,
+    "matching_records_per_port": {
+      "5432": 3,
+      "6379": 3
+    }
+  },
+  "backup": {
+    "successful_automatic_runs": 2,
+    "start_interval_seconds": 120.76133,
+    "restore_rows": {
+      "applicants": 1003,
+      "announcement": 1
+    },
+    "table_fingerprints_match": true,
+    "business_db_unchanged": true,
+    "daily_schedule_observed_over_days": false,
+    "new_offhost_copy_hash_result_provided": false
+  }
+}

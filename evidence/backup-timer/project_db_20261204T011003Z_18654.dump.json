@@ -1,0 +1,10 @@
+{
+  "database": "project_db",
+  "backup_file": "project_db_20261204T011003Z_18654.dump",
+  "started_at_utc": "2026-12-04T01:10:03.177259967Z",
+  "completed_at_utc": "2026-12-04T01:10:03.371383890Z",
+  "sha256": "cef162e55e951ecfd444894a8c549ea19644c81909ca587fe9fbb0a3c69ac22b",
+  "bytes": 12252,
+  "archive_list_check": "passed",
+  "restore_check": "not_performed_by_backup_job"
+}

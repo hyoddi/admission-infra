@@ -1,0 +1,7 @@
+digraph G {graph [rankdir=TB,bgcolor="white",pad="0.15",nodesep="0.35",ranksep="0.25"]; node [shape=box,style="solid",fillcolor="white",color="black",fontname="Noto Serif CJK KR",fontsize=12,margin="0.14,0.09"]; edge [color="black",fontname="Noto Serif CJK KR",fontsize=10];pc [label="실습 PC · 브라우저 / k6
+VPN + LB2 SSH 터널"]; vip [label="서비스 VIP"]; lb1 [label="LB1 · Nginx / Keepalived
+평상시 활성"]; lb2 [label="LB2 · Nginx / Keepalived
+대기"]; a1 [label="APP1 · 화면 + API
+Flask / Gunicorn"]; a2 [label="APP2 · 화면 + API
+Flask / Gunicorn"]; data [label="DATA
+PostgreSQL · Redis · Prometheus"];pc->vip;vip->lb1;vip->lb2[style=dashed,label="장애 시"];lb1->a1;lb1->a2;lb2->a1[style=dashed];lb2->a2[style=dashed];a1->data;a2->data;lb1->lb2[dir=both,style=dotted,label="VRRP"];{rank=same;lb1;lb2;}{rank=same;a1;a2;}}

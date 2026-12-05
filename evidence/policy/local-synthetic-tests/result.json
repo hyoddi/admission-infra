@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "policies": [
+    "P001",
+    "P002"
+  ],
+  "checked_vm_count": 5,
+  "checked_ssh_rule_count": 1,
+  "violations": [],
+  "evidence_kind": "synthetic_fixture",
+  "input_sha256": "e5c218122612145bec1cea2f4ad0593b6585b9eb057cf8e6346e7d677753649f",
+  "checked_at_utc": "2026-12-04T13:57:24.989367+00:00"
+}

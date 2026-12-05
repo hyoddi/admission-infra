@@ -1,0 +1,10 @@
+[Unit]
+Description=Two bounded automatic backup verification runs
+
+[Timer]
+OnActiveSec=15s
+OnActiveSec=135s
+AccuracySec=1s
+RandomizedDelaySec=0
+Unit=project-db-backup.service
+RemainAfterElapse=yes
